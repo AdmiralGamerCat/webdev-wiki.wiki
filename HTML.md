@@ -2,4 +2,4 @@ HTML (HyperText Markup Language): HTML is the foundational language used to crea
 It defines the layout of web pages using elements like headings, paragraphs, images, and links.
 HTML forms the skeleton of a webpage.
 
-![image](https://github.com/user-attachments/assets/c242607e-3983-4b9a-b9fe-855232cf7687)
+![image](https://github.com/user-attachments/assets/a913b9f4-27cf-4274-b1bd-5dcace1ecb61)
